@@ -1,0 +1,16 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: EquitEdge Docs
+  structure:
+    - type: section
+      key: documentation
+      title: Documentation
+      path: documentation
+      children:
+        - type: space
+          key: equitedge-docs
+          title: EquitEdge Docs
+          path: docs
+          default: true
+          content:
+            directory: ./
